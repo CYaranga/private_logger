@@ -27,7 +27,7 @@ jobs:
         run: bun install --frozen-lockfile
 
       - name: Type Check
-        run: bun tsc --noEmit
+        run: bun check --no-script
 
   check-frontend:
     name: Check Frontend
@@ -49,7 +49,7 @@ jobs:
         run: bun install --frozen-lockfile
 
       - name: Type Check
-        run: bun tsc --noEmit
+        run: bun check --no-script
 
       - name: Build
         run: bun run build
